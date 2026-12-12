@@ -1,0 +1,26 @@
+# PR 을 올리거나 고칠 때마다 장소 데이터를 자동으로 검사해요.
+# 실패하면 PR 화면에 빨간 ✕, 통과하면 초록 ✓ 가 떠요.
+name: 장소 데이터 검사 (check data)
+
+on:
+  pull_request:
+  workflow_dispatch:   # Actions 탭에서 손으로 돌려 볼 수도 있어요
+
+permissions:
+  contents: read
+
+jobs:
+  check-data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: 저장소 내려받기 (checkout)
+        uses: actions/checkout@v4
+
+      - name: 파이썬 준비 (setup python)
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: places.json 검사 (run checker)
+        run: python3 scripts/check_data.py
