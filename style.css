@@ -46,7 +46,7 @@ body {
 .regionbar {
   position: sticky;
   top: 0;
-  z-index: 1000;
+  z-index: 1100;
   background: rgba(255, 248, 239, 0.95);
   backdrop-filter: blur(6px);
   border-bottom: 1px solid var(--line);
@@ -227,4 +227,10 @@ body {
   .layout { grid-template-columns: 1fr; }
   .map-panel { position: static; }
   .map { height: 320px; min-height: 0; }
+  .regionbar-inner { padding: 10px 0 10px 16px; gap: 6px; }
+  .regionbar-label { font-size: 0.9rem; }
+  /* 휴대폰: 지역 버튼을 한 줄로, 옆으로 밀어서 보기 */
+  .regionbar .chips { flex-wrap: nowrap; overflow-x: auto; width: 100%; padding-right: 16px; scrollbar-width: none; }
+  .regionbar .chips::-webkit-scrollbar { display: none; }
+  .chip { flex: 0 0 auto; }
 }
