@@ -1,11 +1,14 @@
 // 크리스마스, 어디 가야하지? — 서버 없이 data/places.json 을 읽어,
-// 고른 지역의 갈 만한 곳을 카드로 보여 줍니다.
+// 고른 지역의 갈 만한 곳을 카드와 지도로 보여 줍니다.
 (function () {
-  const state = { data: null, region: null, picked: null };
+  const ALL = "전체";
+  const state = { data: null, region: ALL, selected: null };
+  const markers = new Map(); // 장소 이름 → 지도 표시
 
   const $regions = document.getElementById("regions");
   const $cards = document.getElementById("cards");
   const $status = document.getElementById("status");
+  const $pick = document.getElementById("pick");
 
   function loadData() {
     // 웹에 올리면 data/places.json 을 바로 읽습니다.
@@ -22,78 +25,133 @@
       });
   }
 
-  function placesInRegion() {
+  // ---------- 지도 ----------
+  const map = window.L
+    ? L.map("map", { scrollWheelZoom: false }).setView([37.56, 126.99], 11)
+    : null;
+  if (map) {
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 18,
+      attribution: "&copy; OpenStreetMap",
+    }).addTo(map);
+  } else {
+    document.getElementById("map").textContent = "지도를 불러오지 못했어요. 인터넷 연결을 확인해 주세요.";
+  }
+
+  function pinIcon(num, active) {
+    return L.divIcon({
+      className: "",
+      html: '<span class="pin' + (active ? " pin-active" : "") + '"><b>' + num + "</b></span>",
+      iconSize: [30, 30],
+      iconAnchor: [15, 15],
+    });
+  }
+
+  function renderMap(list) {
+    if (!map) return;
+    markers.forEach(function (m) { m.remove(); });
+    markers.clear();
+    list.forEach(function (p, i) {
+      const m = L.marker([p.lat, p.lng], { icon: pinIcon(i + 1, false), title: p.name })
+        .addTo(map)
+        .bindTooltip(p.name, { direction: "top", offset: [0, -14] });
+      m.on("click", function () { select(p, true); });
+      markers.set(p.name, m);
+    });
+    if (list.length === 1) map.setView([list[0].lat, list[0].lng], 14);
+    else if (list.length > 1) map.fitBounds(list.map(function (p) { return [p.lat, p.lng]; }), { padding: [40, 40], maxZoom: 14 });
+  }
+
+  // ---------- 화면 ----------
+  function visible() {
+    if (state.region === ALL) return state.data.places;
     return state.data.places.filter(function (p) { return p.region === state.region; });
   }
 
   function renderRegions() {
     $regions.replaceChildren();
-    state.data.regions.forEach(function (r) {
-      const count = state.data.places.filter(function (p) { return p.region === r; }).length;
+    [ALL].concat(state.data.regions).forEach(function (r) {
+      const count = r === ALL
+        ? state.data.places.length
+        : state.data.places.filter(function (p) { return p.region === r; }).length;
       const b = document.createElement("button");
       b.type = "button";
       b.className = "chip";
-      b.textContent = r + " " + count;
+      b.innerHTML = '<span></span><em></em>';
+      b.querySelector("span").textContent = r;
+      b.querySelector("em").textContent = count;
       b.setAttribute("aria-pressed", String(r === state.region));
       b.addEventListener("click", function () {
         state.region = r;
-        state.picked = null;
+        state.selected = null;
         render();
       });
       $regions.appendChild(b);
     });
   }
 
-  function card(p) {
+  function card(p, i) {
     const el = document.createElement("article");
-    el.className = "card" + (state.picked ? " highlight" : "");
+    el.className = "card";
+    el.tabIndex = 0;
+    el.dataset.name = p.name;
     el.innerHTML =
-      '<div class="card-top"></div>' +
-      '<div class="card-body">' +
-      '<span class="card-kind"></span><h3></h3><p></p>' +
-      '<a target="_blank" rel="noopener">참고한 자료 보기 ↗</a>' +
-      "</div>";
+      '<div class="card-head"><span class="card-num"></span><span class="card-kind"></span><span class="card-region"></span></div>' +
+      '<h3></h3><p></p>' +
+      '<a target="_blank" rel="noopener">참고한 자료 보기 ↗</a>';
+    el.querySelector(".card-num").textContent = i + 1;
     el.querySelector(".card-kind").textContent = p.kind;
+    el.querySelector(".card-region").textContent = p.region;
     el.querySelector("h3").textContent = p.name;
     el.querySelector("p").textContent = p.desc;
-    el.querySelector("a").href = p.source;
+    const a = el.querySelector("a");
+    a.href = p.source;
+    a.addEventListener("click", function (e) { e.stopPropagation(); });
+    el.addEventListener("click", function () { select(p, false); });
+    el.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); select(p, false); }
+    });
     return el;
   }
 
-  function renderCards() {
-    if (!state.region) {
-      $cards.replaceChildren();
-      $status.textContent = "위에서 지역을 골라 보세요 🎄";
-      return;
+  function select(p, fromMap) {
+    state.selected = p.name;
+    const list = visible();
+    $cards.querySelectorAll(".card").forEach(function (el) {
+      el.classList.toggle("selected", el.dataset.name === p.name);
+    });
+    if (map) {
+      list.forEach(function (q, i) {
+        const m = markers.get(q.name);
+        if (m) {
+          m.setIcon(pinIcon(i + 1, q.name === p.name));
+          m.setZIndexOffset(q.name === p.name ? 1000 : 0);
+        }
+      });
+      const m = markers.get(p.name);
+      if (m) { map.panTo([p.lat, p.lng]); m.openTooltip(); }
     }
-    const list = state.picked ? [state.picked] : placesInRegion();
-    $cards.replaceChildren.apply($cards, list.map(card));
-    $status.textContent = state.picked
-      ? "🎁 이번 크리스마스엔 " + state.region + "의 여기 어때요?"
-      : state.region + "에서 갈 만한 곳 " + list.length + "곳";
+    const el = $cards.querySelector('.card[data-name="' + CSS.escape(p.name) + '"]');
+    if (el && fromMap) el.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    $status.textContent = "🎁 " + p.name + " 어때요?";
   }
 
   function render() {
+    const list = visible();
     renderRegions();
-    renderCards();
-    document.getElementById("pick").disabled = !state.region;
-    document.getElementById("reset").hidden = !state.picked;
+    $cards.replaceChildren.apply($cards, list.map(card));
+    $status.textContent = (state.region === ALL ? "서울 전체" : state.region) + "에서 갈 만한 곳 " + list.length + "곳";
+    renderMap(list);
   }
 
-  document.getElementById("pick").addEventListener("click", function () {
-    const list = placesInRegion();
+  $pick.addEventListener("click", function () {
+    const list = visible();
     if (list.length === 0) return;
     let next = list[Math.floor(Math.random() * list.length)];
-    if (list.length > 1 && state.picked && next.name === state.picked.name) {
+    if (list.length > 1 && next.name === state.selected) {
       next = list[(list.indexOf(next) + 1) % list.length];
     }
-    state.picked = next;
-    render();
-  });
-
-  document.getElementById("reset").addEventListener("click", function () {
-    state.picked = null;
-    render();
+    select(next, true);
   });
 
   loadData()

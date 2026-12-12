@@ -4,33 +4,45 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>크리스마스, 어디 가야하지?</title>
+  <!-- 지도: Leaflet + OpenStreetMap (서버 없이 인터넷에서 바로 불러옵니다) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="hero">
-    <p class="hero-deco" aria-hidden="true">❄ 🎄 ❄</p>
-    <h1>크리스마스, 어디 가야하지?</h1>
-    <p class="intro">사람 많고 정신없는 크리스마스 당일, 소중한 사람들과 특별한 추억을 쌓고 싶을때</p>
+    <div class="hero-inner">
+      <p class="hero-deco" aria-hidden="true">❄ 🎄 ❄</p>
+      <h1>크리스마스, 어디 가야하지?</h1>
+      <p class="intro">사람 많고 정신없는 크리스마스 당일, 소중한 사람들과 특별한 추억을 쌓고 싶을때</p>
+    </div>
+    <div class="ribbon" aria-hidden="true"></div>
   </header>
 
-  <main>
-    <section class="picker" aria-label="장소 고르기">
-      <div class="picker-row">
-        <h2>어느 지역으로 갈까요?</h2>
-        <div id="regions" class="chips" role="group" aria-label="지역"></div>
-      </div>
-      <div class="actions">
-        <button id="pick" class="btn-gift" type="button">🎁 이 지역에서 한 곳만 골라 주세요</button>
-        <button id="reset" class="btn-plain" type="button">다시 전체 보기</button>
-      </div>
+  <nav class="regionbar" aria-label="지역 고르기">
+    <div class="regionbar-inner">
+      <span class="regionbar-label">어느 지역으로 갈까요?</span>
+      <div id="regions" class="chips" role="group" aria-label="지역"></div>
+    </div>
+  </nav>
+
+  <main class="layout">
+    <section class="map-panel" aria-label="지도">
+      <div id="map" class="map"></div>
+      <p class="map-note">번호를 누르면 카드가, 카드를 누르면 지도 위치가 표시돼요.</p>
     </section>
 
-    <p id="status" class="status" aria-live="polite"></p>
-    <section id="cards" class="cards" aria-label="갈 만한 곳"></section>
+    <section class="list-panel">
+      <div class="list-head">
+        <h2 id="status" class="status" aria-live="polite"></h2>
+        <button id="pick" class="btn-gift" type="button">🎁 한 곳만 골라 주세요</button>
+      </div>
+      <div id="cards" class="cards" aria-label="갈 만한 곳"></div>
+    </section>
   </main>
 
-  <footer class="footer">장소 정보는 위키백과를 참고했어요. 방문 전 운영 정보는 꼭 확인해 주세요.</footer>
+  <footer class="footer">장소 정보는 위키백과, 위치는 위키백과·OpenStreetMap을 참고했어요. 방문 전 운영 정보는 꼭 확인해 주세요.</footer>
 
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="data/places.js"></script>
   <script src="app.js"></script>
 </body>

@@ -1,11 +1,17 @@
+/* 크리스마스 색: 빨강(강조·선택), 초록(기본·지역), 크림(배경) 세 가지로만 씁니다. */
 :root {
   --red: #c8102e;
   --red-dark: #8f0b20;
+  --red-soft: #fdebee;
   --green: #1b6b3a;
   --green-dark: #0f4425;
+  --green-soft: #e8f3ec;
   --cream: #fff8ef;
   --ink: #2b2b2b;
   --muted: #6b6b6b;
+  --line: #eadfd2;
+  --radius: 16px;
+  --shadow: 0 6px 20px rgba(15, 68, 37, 0.10);
 }
 
 * { box-sizing: border-box; }
@@ -19,57 +25,135 @@ body {
   word-break: keep-all;
 }
 
+/* ---------- 머리말 ---------- */
 .hero {
-  background: linear-gradient(135deg, var(--red) 0%, var(--red-dark) 100%);
+  background:
+    radial-gradient(circle at 15% 20%, rgba(255,255,255,0.12) 0 2px, transparent 3px) 0 0 / 60px 60px,
+    linear-gradient(135deg, var(--red) 0%, var(--red-dark) 100%);
   color: #fff;
   text-align: center;
-  padding: 48px 20px 56px;
-  border-bottom: 8px solid var(--green);
 }
-.hero-deco { margin: 0 0 8px; font-size: 1.4rem; letter-spacing: 0.4em; }
-.hero h1 { margin: 0 0 12px; font-size: clamp(1.8rem, 5vw, 2.8rem); }
+.hero-inner { padding: 44px 20px 36px; }
+.hero-deco { margin: 0 0 6px; font-size: 1.3rem; letter-spacing: 0.4em; }
+.hero h1 { margin: 0 0 10px; font-size: clamp(1.8rem, 5vw, 2.8rem); letter-spacing: -0.02em; }
 .intro { margin: 0 auto; max-width: 560px; font-size: 1.05rem; opacity: 0.95; }
-
-main { max-width: 960px; margin: 0 auto; padding: 0 20px 40px; }
-
-.picker {
-  background: #fff;
-  margin-top: -28px;
-  border-radius: 16px;
-  padding: 20px 24px;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
-  border-top: 4px solid var(--green);
+.ribbon {
+  height: 10px;
+  background: repeating-linear-gradient(-45deg, var(--green) 0 14px, #fff 14px 20px, var(--red) 20px 34px, #fff 34px 40px);
 }
-.picker-row { margin-bottom: 14px; }
-.picker h2 { font-size: 0.95rem; color: var(--green-dark); margin: 0 0 8px; }
+
+/* ---------- 지역 바 ---------- */
+.regionbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(255, 248, 239, 0.95);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--line);
+}
+.regionbar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.regionbar-label { font-weight: 700; color: var(--green-dark); }
 
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   border: 2px solid var(--green);
   background: #fff;
   color: var(--green-dark);
   border-radius: 999px;
-  padding: 6px 14px;
+  padding: 5px 12px 5px 14px;
   font-size: 0.95rem;
-  cursor: pointer;
   font-family: inherit;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
 }
+.chip em {
+  font-style: normal;
+  font-size: 0.75rem;
+  background: var(--green-soft);
+  color: var(--green-dark);
+  border-radius: 999px;
+  padding: 0 7px;
+}
+.chip:hover { background: var(--green-soft); }
 .chip[aria-pressed="true"] { background: var(--green); color: #fff; }
-.chip:focus-visible, button:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+.chip[aria-pressed="true"] em { background: #fff; color: var(--green); }
+.chip:focus-visible, button:focus-visible, .card:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
 
-.actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
-.btn-gift, .btn-plain {
-  border-radius: 10px;
-  padding: 10px 18px;
-  font-size: 1rem;
-  cursor: pointer;
-  font-family: inherit;
+/* ---------- 본문: 지도 + 카드 ---------- */
+.layout {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 20px 40px;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: 24px;
+  align-items: start;
 }
-.btn-gift { background: var(--red); color: #fff; border: none; font-weight: 700; }
-.btn-gift:hover { background: var(--red-dark); }
-.btn-plain { background: #fff; color: var(--red); border: 2px solid var(--red); }
+.map-panel { position: sticky; top: 76px; }
+.map {
+  height: calc(100vh - 140px);
+  min-height: 360px;
+  border-radius: var(--radius);
+  border: 3px solid var(--green);
+  box-shadow: var(--shadow);
+  background: var(--green-soft);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+}
+.map-note { margin: 8px 4px 0; color: var(--muted); font-size: 0.85rem; }
 
-.status { color: var(--muted); margin: 20px 0 12px; }
+.pin {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  background: var(--green);
+  border: 2px solid #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  color: #fff;
+  font: 700 0.8rem/1 "Apple SD Gothic Neo", sans-serif;
+}
+.pin b { transform: rotate(45deg); }
+.pin-active { background: var(--red); width: 36px; height: 36px; margin: -3px; }
+
+.list-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.status { margin: 0; font-size: 1.2rem; color: var(--green-dark); }
+
+.btn-gift {
+  background: var(--red);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 10px 18px;
+  font: 700 0.95rem inherit;
+  font-family: inherit;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(200, 16, 46, 0.3);
+}
+.btn-gift:hover { background: var(--red-dark); }
 
 .cards {
   display: grid;
@@ -77,33 +161,70 @@ main { max-width: 960px; margin: 0 auto; padding: 0 20px 40px; }
   gap: 16px;
 }
 .card {
+  position: relative;
   background: #fff;
-  border-radius: 14px;
-  overflow: hidden;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+  border-radius: var(--radius);
+  border: 2px solid var(--line);
+  box-shadow: var(--shadow);
+  padding: 18px 18px 16px;
   display: flex;
   flex-direction: column;
-  border: 2px solid transparent;
-  transition: transform 0.15s ease;
+  gap: 8px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
 }
-.card:hover { transform: translateY(-3px); }
-.card.highlight { border-color: var(--red); }
-.card-top {
-  height: 8px;
-  background: repeating-linear-gradient(45deg, var(--red) 0 12px, #fff 12px 18px, var(--green) 18px 30px, #fff 30px 36px);
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 6px;
+  background: var(--green);
 }
-.card-body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
-.card-kind {
-  align-self: flex-start;
+.card:hover { transform: translateY(-3px); border-color: var(--green); }
+.card.selected { border-color: var(--red); background: var(--red-soft); box-shadow: 0 8px 24px rgba(200, 16, 46, 0.2); }
+.card.selected::before { background: var(--red); }
+
+.card-head { display: flex; align-items: center; gap: 6px; }
+.card-num {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
   background: var(--green);
   color: #fff;
+  font-weight: 700;
   font-size: 0.8rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.card.selected .card-num { background: var(--red); }
+.card-kind {
+  background: var(--green-soft);
+  color: var(--green-dark);
+  font-size: 0.78rem;
+  font-weight: 700;
   border-radius: 6px;
   padding: 2px 8px;
 }
-.card h3 { margin: 0; font-size: 1.2rem; color: var(--red-dark); }
-.card p { margin: 0; color: var(--ink); flex: 1; }
-.card a { color: var(--green); font-size: 0.85rem; }
+.card-region { margin-left: auto; color: var(--muted); font-size: 0.8rem; }
+.card h3 { margin: 2px 0 0; font-size: 1.2rem; color: var(--red-dark); }
+.card p { margin: 0; flex: 1; }
+.card a { color: var(--green); font-size: 0.85rem; font-weight: 600; }
 
-.footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 24px 20px 40px; }
-.btn-gift:disabled { background: #d9a3ab; cursor: not-allowed; }
+.leaflet-tooltip { font-family: inherit; font-weight: 700; color: var(--green-dark); }
+
+.footer {
+  text-align: center;
+  color: #fff;
+  background: var(--green-dark);
+  font-size: 0.85rem;
+  padding: 20px;
+}
+
+/* ---------- 좁은 화면 ---------- */
+@media (max-width: 860px) {
+  .layout { grid-template-columns: 1fr; }
+  .map-panel { position: static; }
+  .map { height: 320px; min-height: 0; }
+}
