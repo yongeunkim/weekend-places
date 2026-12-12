@@ -1,0 +1,75 @@
+{
+  "regions": ["서울"],
+  "places": [
+    {
+      "region": "서울",
+      "name": "경복궁",
+      "desc": "조선의 법궁, 근정전과 경회루가 있는 궁궐",
+      "kind": "궁궐",
+      "source": "https://ko.wikipedia.org/wiki/%EA%B2%BD%EB%B3%B5%EA%B6%81"
+    },
+    {
+      "region": "서울",
+      "name": "창덕궁",
+      "desc": "자연과 어우러진 유네스코 세계유산 궁궐",
+      "kind": "궁궐",
+      "source": "https://ko.wikipedia.org/wiki/%EC%B0%BD%EB%8D%95%EA%B6%81"
+    },
+    {
+      "region": "서울",
+      "name": "덕수궁",
+      "desc": "돌담길과 석조전이 있는 도심 속 궁궐",
+      "kind": "궁궐",
+      "source": "https://ko.wikipedia.org/wiki/%EA%B2%BD%EC%9A%B4%EA%B6%81"
+    },
+    {
+      "region": "서울",
+      "name": "N서울타워",
+      "desc": "남산 꼭대기에서 서울 야경을 내려다보는 타워",
+      "kind": "전망대",
+      "source": "https://ko.wikipedia.org/wiki/N%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C"
+    },
+    {
+      "region": "서울",
+      "name": "남산",
+      "desc": "서울 한가운데 산책로가 이어진 도심 속 산",
+      "kind": "산",
+      "source": "https://ko.wikipedia.org/wiki/%EB%82%A8%EC%82%B0_(%EC%84%9C%EC%9A%B8)"
+    },
+    {
+      "region": "서울",
+      "name": "북한산",
+      "desc": "백운대 등 화강암 봉우리가 멋진 국립공원",
+      "kind": "산",
+      "source": "https://ko.wikipedia.org/wiki/%EB%B6%81%ED%95%9C%EC%82%B0"
+    },
+    {
+      "region": "서울",
+      "name": "국립중앙박물관",
+      "desc": "선사부터 근대까지 우리 역사를 담은 박물관",
+      "kind": "박물관",
+      "source": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC%EA%B4%80"
+    },
+    {
+      "region": "서울",
+      "name": "북촌 한옥마을",
+      "desc": "궁궐 사이 골목에 한옥이 모여 있는 마을",
+      "kind": "마을",
+      "source": "https://ko.wikipedia.org/wiki/%EB%B6%81%EC%B4%8C_%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84"
+    },
+    {
+      "region": "서울",
+      "name": "청계천",
+      "desc": "도심을 가로지르며 걷기 좋은 복원 하천",
+      "kind": "하천",
+      "source": "https://ko.wikipedia.org/wiki/%EC%B2%AD%EA%B3%84%EC%B2%9C"
+    },
+    {
+      "region": "서울",
+      "name": "여의도 한강공원",
+      "desc": "한강을 따라 산책하고 강바람을 쐬는 공원",
+      "kind": "공원",
+      "source": "https://ko.wikipedia.org/wiki/%EC%97%AC%EC%9D%98%EB%8F%84"
+    }
+  ]
+}
