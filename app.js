@@ -2,13 +2,15 @@
 // 고른 지역의 갈 만한 곳을 카드와 지도로 보여 줍니다.
 (function () {
   const ALL = "전체";
-  const state = { data: null, region: ALL, selected: null };
+  const state = { data: null, region: ALL, selected: null, indoorOnly: false };
   const markers = new Map(); // 장소 이름 → 지도 표시
 
   const $regions = document.getElementById("regions");
   const $cards = document.getElementById("cards");
   const $status = document.getElementById("status");
   const $pick = document.getElementById("pick");
+  const $indoor = document.getElementById("indoor");
+  const $empty = document.getElementById("empty");
 
   function loadData() {
     // 웹에 올리면 data/places.json 을 바로 읽습니다.
@@ -63,17 +65,23 @@
   }
 
   // ---------- 화면 ----------
+  // '☔ 실내만' 을 켜면 indoor 가 true 인 장소만 남깁니다.
+  function pool() {
+    if (!state.indoorOnly) return state.data.places;
+    return state.data.places.filter(function (p) { return p.indoor === true; });
+  }
+
   function visible() {
-    if (state.region === ALL) return state.data.places;
-    return state.data.places.filter(function (p) { return p.region === state.region; });
+    if (state.region === ALL) return pool();
+    return pool().filter(function (p) { return p.region === state.region; });
   }
 
   function renderRegions() {
     $regions.replaceChildren();
     [ALL].concat(state.data.regions).forEach(function (r) {
       const count = r === ALL
-        ? state.data.places.length
-        : state.data.places.filter(function (p) { return p.region === r; }).length;
+        ? pool().length
+        : pool().filter(function (p) { return p.region === r; }).length;
       const b = document.createElement("button");
       b.type = "button";
       b.className = "chip";
@@ -176,9 +184,20 @@
     const list = visible();
     renderRegions();
     $cards.replaceChildren.apply($cards, list.map(card));
-    $status.textContent = (state.region === ALL ? "서울 전체" : state.region) + "에서 갈 만한 곳 " + list.length + "곳";
+    const where = state.region === ALL ? "서울 전체" : state.region;
+    $status.textContent = where + "에서 갈 만한 " + (state.indoorOnly ? "실내 장소 " : "곳 ") + list.length + "곳";
+    $indoor.setAttribute("aria-pressed", String(state.indoorOnly));
+    $empty.hidden = list.length > 0;
+    $empty.textContent = "☔ " + where + "에는 아직 실내 장소가 없어요. 다른 지역을 고르거나 '실내만'을 꺼 보세요.";
+    $pick.disabled = list.length === 0;
     renderMap(list);
   }
+
+  $indoor.addEventListener("click", function () {
+    state.indoorOnly = !state.indoorOnly;
+    state.selected = null;
+    render();
+  });
 
   $pick.addEventListener("click", function () {
     const list = visible();

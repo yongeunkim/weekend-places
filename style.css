@@ -88,6 +88,22 @@ body {
 .chip:hover { background: var(--green-soft); }
 .chip[aria-pressed="true"] { background: var(--green); color: #fff; }
 .chip[aria-pressed="true"] em { background: #fff; color: var(--green); }
+/* 비 오는 날: 실내만 보기 (켜면 빨강) */
+.toggle-indoor {
+  border: 2px solid var(--red);
+  background: #fff;
+  color: var(--red-dark);
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+.toggle-indoor:hover { background: var(--red-soft); }
+.toggle-indoor[aria-pressed="true"] { background: var(--red); color: #fff; }
+
 .chip:focus-visible, button:focus-visible, .card:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
 
 /* ---------- 본문: 지도 + 카드 ---------- */
@@ -154,6 +170,17 @@ body {
   box-shadow: 0 4px 12px rgba(200, 16, 46, 0.3);
 }
 .btn-gift:hover { background: var(--red-dark); }
+.btn-gift:disabled { opacity: 0.45; cursor: not-allowed; box-shadow: none; }
+
+.empty {
+  margin: 0 0 14px;
+  padding: 16px 18px;
+  border: 2px dashed var(--red);
+  border-radius: var(--radius);
+  background: var(--red-soft);
+  color: var(--red-dark);
+  font-weight: 600;
+}
 
 .cards {
   display: grid;
@@ -269,4 +296,5 @@ body {
   .regionbar .chips { flex-wrap: nowrap; overflow-x: auto; width: 100%; padding-right: 16px; scrollbar-width: none; }
   .regionbar .chips::-webkit-scrollbar { display: none; }
   .chip { flex: 0 0 auto; }
+  .toggle-indoor { margin-right: 16px; }
 }
