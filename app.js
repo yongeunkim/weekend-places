@@ -90,6 +90,41 @@
     });
   }
 
+  // 사진이 안 열리면(주소가 바뀌었거나 인터넷이 끊겼을 때) 대신 보여 줄 그림
+  const PLACEHOLDER = "images/placeholder.svg";
+
+  function photo(p) {
+    const fig = document.createElement("figure");
+    fig.className = "card-photo";
+    const img = document.createElement("img");
+    img.src = p.image || PLACEHOLDER;
+    img.alt = p.name + " 사진";
+    img.loading = "lazy";      // 화면에 가까워질 때만 불러와요
+    img.decoding = "async";
+    img.width = 640;
+    img.height = 360;
+    img.addEventListener("error", function () {
+      if (img.getAttribute("src") === PLACEHOLDER) return; // 임시 그림마저 실패하면 그만
+      img.src = PLACEHOLDER;
+      img.alt = p.name + " (사진을 불러오지 못했어요)";
+      fig.classList.add("is-fallback");
+    });
+    fig.appendChild(img);
+    if (p.imageCredit) {
+      const credit = document.createElement(p.imagePage ? "a" : "figcaption");
+      credit.className = "card-credit";
+      credit.textContent = p.imageCredit;
+      if (p.imagePage) {
+        credit.href = p.imagePage;
+        credit.target = "_blank";
+        credit.rel = "noopener";
+        credit.addEventListener("click", function (e) { e.stopPropagation(); });
+      }
+      fig.appendChild(credit);
+    }
+    return fig;
+  }
+
   function card(p, i) {
     const el = document.createElement("article");
     el.className = "card";
@@ -98,13 +133,14 @@
     el.innerHTML =
       '<div class="card-head"><span class="card-num"></span><span class="card-kind"></span><span class="card-region"></span></div>' +
       '<h3></h3><p></p>' +
-      '<a target="_blank" rel="noopener">참고한 자료 보기 ↗</a>';
+      '<a class="card-source" target="_blank" rel="noopener">참고한 자료 보기 ↗</a>';
+    el.prepend(photo(p));
     el.querySelector(".card-num").textContent = i + 1;
     el.querySelector(".card-kind").textContent = p.kind;
     el.querySelector(".card-region").textContent = p.region;
     el.querySelector("h3").textContent = p.name;
     el.querySelector("p").textContent = p.desc;
-    const a = el.querySelector("a");
+    const a = el.querySelector(".card-source");
     a.href = p.source;
     a.addEventListener("click", function (e) { e.stopPropagation(); });
     el.addEventListener("click", function () { select(p, false); });
