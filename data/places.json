@@ -20,7 +20,10 @@
       "indoor": false,
       "source": "https://ko.wikipedia.org/wiki/%EA%B2%BD%EB%B3%B5%EA%B6%81",
       "lat": 37.57861,
-      "lng": 126.97722
+      "lng": 126.97722,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/960px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg",
+      "imageCredit": "사진: 서울관광 아카이브 · KOGL Type 1",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg"
     },
     {
       "region": "종로구",
@@ -30,7 +33,10 @@
       "indoor": false,
       "source": "https://ko.wikipedia.org/wiki/%EC%B0%BD%EB%8D%95%EA%B6%81",
       "lat": 37.57948,
-      "lng": 126.99118
+      "lng": 126.99118,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_%282012%29.jpg/960px-%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_%282012%29.jpg",
+      "imageCredit": "사진: 문화재청 · KOGL Type 1",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_(2012).jpg"
     },
     {
       "region": "종로구",
@@ -40,7 +46,10 @@
       "indoor": false,
       "source": "https://ko.wikipedia.org/wiki/%EC%B0%BD%EA%B2%BD%EA%B6%81",
       "lat": 37.57878,
-      "lng": 126.99497
+      "lng": 126.99497,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/%EC%B0%BD%EA%B2%BD%EA%B6%81_%EC%A0%95%EB%A9%B4_%EC%A0%84%EA%B2%BD1_%282014%29.jpg/960px-%EC%B0%BD%EA%B2%BD%EA%B6%81_%EC%A0%95%EB%A9%B4_%EC%A0%84%EA%B2%BD1_%282014%29.jpg",
+      "imageCredit": "사진: 서울시 · CC BY 2.0 kr",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:%EC%B0%BD%EA%B2%BD%EA%B6%81_%EC%A0%95%EB%A9%B4_%EC%A0%84%EA%B2%BD1_(2014).jpg"
     },
     {
       "region": "종로구",
@@ -50,7 +59,10 @@
       "indoor": false,
       "source": "https://ko.wikipedia.org/wiki/%EC%A2%85%EB%AC%98",
       "lat": 37.57444,
-      "lng": 126.99417
+      "lng": 126.99417,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Jeongjeon%2C_Jongmyo_%28Summer%2C_2013%29.jpg/960px-Jeongjeon%2C_Jongmyo_%28Summer%2C_2013%29.jpg",
+      "imageCredit": "사진: Cultural Heritage Administration · KOGL Type 1",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:Jeongjeon,_Jongmyo_(Summer,_2013).jpg"
     },
     {
       "region": "종로구",
@@ -60,7 +72,10 @@
       "indoor": false,
       "source": "https://ko.wikipedia.org/wiki/%EB%B6%81%EC%B4%8C%20%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84",
       "lat": 37.58239,
-      "lng": 126.98586
+      "lng": 126.98586,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Bukchon_Hanok_Village_%EB%B6%81%EC%B4%8C_%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84_October_1_2020_15.jpg/960px-Bukchon_Hanok_Village_%EB%B6%81%EC%B4%8C_%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84_October_1_2020_15.jpg",
+      "imageCredit": "사진: S h y numis · CC BY-SA 4.0",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:Bukchon_Hanok_Village_%EB%B6%81%EC%B4%8C_%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84_October_1_2020_15.jpg"
     },
     {
       "region": "종로구",
@@ -70,7 +85,10 @@
       "indoor": true,
       "source": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%ED%98%84%EB%8C%80%EB%AF%B8%EC%88%A0%EA%B4%80%20%EC%84%9C%EC%9A%B8%EA%B4%80",
       "lat": 37.57912,
-      "lng": 126.98043
+      "lng": 126.98043,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/MMCA_Seoul.jpg/960px-MMCA_Seoul.jpg",
+      "imageCredit": "사진: 서울연구원 · CC BY 4.0",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:MMCA_Seoul.jpg"
     },
     {
       "region": "중구",
@@ -80,7 +98,10 @@
       "indoor": false,
       "source": "https://ko.wikipedia.org/wiki/%EA%B2%BD%EC%9A%B4%EA%B6%81",
       "lat": 37.56583,
-      "lng": 126.97472
+      "lng": 126.97472,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/%EB%8D%95%EC%88%98%EA%B6%81_%EC%A0%84%EA%B2%BD_%282013%29.jpg/960px-%EB%8D%95%EC%88%98%EA%B6%81_%EC%A0%84%EA%B2%BD_%282013%29.jpg",
+      "imageCredit": "사진: 문화재청 · KOGL Type 1",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:%EB%8D%95%EC%88%98%EA%B6%81_%EC%A0%84%EA%B2%BD_(2013).jpg"
     },
     {
       "region": "중구",
@@ -90,7 +111,10 @@
       "indoor": false,
       "source": "https://ko.wikipedia.org/wiki/%EB%82%A8%EC%82%B0%20%28%EC%84%9C%EC%9A%B8%29",
       "lat": 37.54968,
-      "lng": 126.99191
+      "lng": 126.99191,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Seoul_Aerial_Shot_13.jpg/960px-Seoul_Aerial_Shot_13.jpg",
+      "imageCredit": "사진: Republic of Korea · CC BY-SA 2.0",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:Seoul_Aerial_Shot_13.jpg"
     },
     {
       "region": "중구",
@@ -100,7 +124,10 @@
       "indoor": false,
       "source": "https://ko.wikipedia.org/wiki/%EC%B2%AD%EA%B3%84%EC%B2%9C",
       "lat": 37.56921,
-      "lng": 126.97798
+      "lng": 126.97798,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Seoul_Cheonggyecheon_night.jpg/960px-Seoul_Cheonggyecheon_night.jpg",
+      "imageCredit": "사진: Wikimedia Commons · Copyrighted free use",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:Seoul_Cheonggyecheon_night.jpg"
     },
     {
       "region": "중구",
@@ -110,7 +137,10 @@
       "indoor": true,
       "source": "https://ko.wikipedia.org/wiki/%EB%8F%99%EB%8C%80%EB%AC%B8%EB%94%94%EC%9E%90%EC%9D%B8%ED%94%8C%EB%9D%BC%EC%9E%90",
       "lat": 37.56707,
-      "lng": 127.0099
+      "lng": 127.0099,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Dongdaemun_Design_Plaza_at_night%2C_Seoul%2C_Korea.jpg/960px-Dongdaemun_Design_Plaza_at_night%2C_Seoul%2C_Korea.jpg",
+      "imageCredit": "사진: Eugene Lim · CC BY 2.0",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:Dongdaemun_Design_Plaza_at_night,_Seoul,_Korea.jpg"
     },
     {
       "region": "용산구",
@@ -120,7 +150,10 @@
       "indoor": true,
       "source": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC%EA%B4%80",
       "lat": 37.52396,
-      "lng": 126.98031
+      "lng": 126.98031,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/National_Museum_of_Korea%2C_Seoul_%282%29_%2840236586235%29.jpg/960px-National_Museum_of_Korea%2C_Seoul_%282%29_%2840236586235%29.jpg",
+      "imageCredit": "사진: Richard Mortel · CC BY 2.0",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Korea,_Seoul_(2)_(40236586235).jpg"
     },
     {
       "region": "용산구",
@@ -130,7 +163,10 @@
       "indoor": false,
       "source": "https://ko.wikipedia.org/wiki/N%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C",
       "lat": 37.55127,
-      "lng": 126.98828
+      "lng": 126.98828,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Seoul_Tower_%284394893276%29.jpg",
+      "imageCredit": "사진: Christopher (Flickr) · CC BY 2.0",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:Seoul_Tower_(4394893276).jpg"
     },
     {
       "region": "용산구",
@@ -140,7 +176,10 @@
       "indoor": true,
       "source": "https://ko.wikipedia.org/wiki/%EC%A0%84%EC%9F%81%EA%B8%B0%EB%85%90%EA%B4%80",
       "lat": 37.53597,
-      "lng": 126.97729
+      "lng": 126.97729,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/War_Memorial_of_Korea_main_building.JPG/960px-War_Memorial_of_Korea_main_building.JPG",
+      "imageCredit": "사진: Adbar · CC BY-SA 3.0",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:War_Memorial_of_Korea_main_building.JPG"
     },
     {
       "region": "영등포구",
@@ -150,7 +189,10 @@
       "indoor": false,
       "source": "https://ko.wikipedia.org/wiki/%EC%97%AC%EC%9D%98%EB%8F%84",
       "lat": 37.52567,
-      "lng": 126.93606
+      "lng": 126.93606,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Yeouido_Hangang_Park_from_Mapo_Bridge_1.jpg/960px-Yeouido_Hangang_Park_from_Mapo_Bridge_1.jpg",
+      "imageCredit": "사진: kallerna · CC BY-SA 4.0",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:Yeouido_Hangang_Park_from_Mapo_Bridge_1.jpg"
     },
     {
       "region": "영등포구",
@@ -160,7 +202,10 @@
       "indoor": true,
       "source": "https://ko.wikipedia.org/wiki/63%EC%8A%A4%ED%80%98%EC%96%B4",
       "lat": 37.52071,
-      "lng": 126.93966
+      "lng": 126.93966,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/63_Building.jpg/960px-63_Building.jpg",
+      "imageCredit": "사진: Sebastian Hoering · CC BY-SA 4.0",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:63_Building.jpg"
     },
     {
       "region": "송파구",
@@ -170,7 +215,10 @@
       "indoor": true,
       "source": "https://ko.wikipedia.org/wiki/%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C%ED%83%80%EC%9B%8C",
       "lat": 37.51255,
-      "lng": 127.10268
+      "lng": 127.10268,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Lotte_World_morning_view_8.jpg/960px-Lotte_World_morning_view_8.jpg",
+      "imageCredit": "사진: kallerna · CC BY-SA 4.0",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:Lotte_World_morning_view_8.jpg"
     },
     {
       "region": "송파구",
@@ -180,7 +228,10 @@
       "indoor": false,
       "source": "https://ko.wikipedia.org/wiki/%EC%84%9D%EC%B4%8C%ED%98%B8%EC%88%98",
       "lat": 37.51009,
-      "lng": 127.10408
+      "lng": 127.10408,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/%EC%84%9D%EC%B4%8C_%ED%98%B8%EC%88%98%EA%B3%B5%EC%9B%90_%281%29.jpg/960px-%EC%84%9D%EC%B4%8C_%ED%98%B8%EC%88%98%EA%B3%B5%EC%9B%90_%281%29.jpg",
+      "imageCredit": "사진: Jocelyndurrey · CC BY-SA 4.0",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:%EC%84%9D%EC%B4%8C_%ED%98%B8%EC%88%98%EA%B3%B5%EC%9B%90_(1).jpg"
     },
     {
       "region": "송파구",
@@ -190,7 +241,10 @@
       "indoor": false,
       "source": "https://ko.wikipedia.org/wiki/%EC%98%AC%EB%A6%BC%ED%94%BD%EA%B3%B5%EC%9B%90",
       "lat": 37.51615,
-      "lng": 127.13093
+      "lng": 127.13093,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Seoul_Olympic_Park_April_2022.jpg/960px-Seoul_Olympic_Park_April_2022.jpg",
+      "imageCredit": "사진: Woohyun Photos · CC BY-SA 2.0",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:Seoul_Olympic_Park_April_2022.jpg"
     },
     {
       "region": "강남구",
@@ -200,7 +254,10 @@
       "indoor": false,
       "source": "https://ko.wikipedia.org/wiki/%EB%B4%89%EC%9D%80%EC%82%AC",
       "lat": 37.51419,
-      "lng": 127.06024
+      "lng": 127.06024,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Bongeunsa_Seoul_10.jpg/960px-Bongeunsa_Seoul_10.jpg",
+      "imageCredit": "사진: kallerna · CC BY-SA 4.0",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:Bongeunsa_Seoul_10.jpg"
     },
     {
       "region": "강남구",
@@ -210,7 +267,10 @@
       "indoor": true,
       "source": "https://ko.wikipedia.org/wiki/%EC%BD%94%EC%97%91%EC%8A%A4",
       "lat": 37.51187,
-      "lng": 127.05911
+      "lng": 127.05911,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/COEX_Center.jpg/960px-COEX_Center.jpg",
+      "imageCredit": "사진: Christophe95 · CC BY-SA 4.0",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:COEX_Center.jpg"
     },
     {
       "region": "마포구",
@@ -220,7 +280,10 @@
       "indoor": false,
       "source": "https://ko.wikipedia.org/wiki/%EC%9B%94%EB%93%9C%EC%BB%B5%EA%B3%B5%EC%9B%90",
       "lat": 37.56396,
-      "lng": 126.89821
+      "lng": 126.89821,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Haneul_Park_Seoul_12.jpg/960px-Haneul_Park_Seoul_12.jpg",
+      "imageCredit": "사진: U2em · CC BY-SA 3.0",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:Haneul_Park_Seoul_12.jpg"
     },
     {
       "region": "성동구",
@@ -230,7 +293,10 @@
       "indoor": false,
       "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%88%B2",
       "lat": 37.54359,
-      "lng": 127.04474
+      "lng": 127.04474,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Seoul_Forest_%EC%84%9C%EC%9A%B8%EC%88%B2.jpg/960px-Seoul_Forest_%EC%84%9C%EC%9A%B8%EC%88%B2.jpg",
+      "imageCredit": "사진: Christian Bolz · CC BY-SA 4.0",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:Seoul_Forest_%EC%84%9C%EC%9A%B8%EC%88%B2.jpg"
     },
     {
       "region": "강북구",
@@ -240,7 +306,10 @@
       "indoor": false,
       "source": "https://ko.wikipedia.org/wiki/%EB%B6%81%ED%95%9C%EC%82%B0",
       "lat": 37.6588,
-      "lng": 126.9779
+      "lng": 126.9779,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Insoo_peak.jpg/960px-Insoo_peak.jpg",
+      "imageCredit": "사진: Jkp008 · Public domain",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:Insoo_peak.jpg"
     },
     {
       "region": "서울",
@@ -250,7 +319,10 @@
       "indoor": false,
       "source": "https://ko.wikipedia.org/wiki/%EA%B4%91%ED%99%94%EB%AC%B8%EA%B4%91%EC%9E%A5",
       "lat": 37.57278,
-      "lng": 126.97686
+      "lng": 126.97686,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Nightview_of_the_Gwanghwamun_Square_2024.jpg/960px-Nightview_of_the_Gwanghwamun_Square_2024.jpg",
+      "imageCredit": "사진: Seoul Tourism Organization · KOGL Type 1",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:Nightview_of_the_Gwanghwamun_Square_2024.jpg"
     },
     {
       "region": "서울",
@@ -260,7 +332,10 @@
       "indoor": false,
       "source": "https://ko.wikipedia.org/wiki/%EB%AA%85%EB%8F%99",
       "lat": 37.56316,
-      "lng": 126.98716
+      "lng": 126.98716,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/%EB%AA%85%EB%8F%998%EA%B8%B8_%EA%B1%B0%EB%A6%AC_%282020.03%29.jpg/960px-%EB%AA%85%EB%8F%998%EA%B8%B8_%EA%B1%B0%EB%A6%AC_%282020.03%29.jpg",
+      "imageCredit": "사진: 서울연구데이터서비스 · KOGL Type 1",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:%EB%AA%85%EB%8F%998%EA%B8%B8_%EA%B1%B0%EB%A6%AC_(2020.03).jpg"
     },
     {
       "region": "서울",
@@ -270,7 +345,10 @@
       "indoor": false,
       "source": "https://ko.wikipedia.org/wiki/%EB%82%99%EC%82%B0%EA%B3%B5%EC%9B%90",
       "lat": 37.58053,
-      "lng": 127.00761
+      "lng": 127.00761,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/KOCIS_Korea_Seoul_Fortress_20130924_11_%289910956885%29.jpg/960px-KOCIS_Korea_Seoul_Fortress_20130924_11_%289910956885%29.jpg",
+      "imageCredit": "사진: Korea.net (Jeon Han) · CC BY-SA 2.0",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:KOCIS_Korea_Seoul_Fortress_20130924_11_(9910956885).jpg"
     },
     {
       "region": "서울",
@@ -280,7 +358,10 @@
       "indoor": false,
       "source": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%99%95%EC%82%B0",
       "lat": 37.585,
-      "lng": 126.9578
+      "lng": 126.9578,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Mount_Inwang.jpg/960px-Mount_Inwang.jpg",
+      "imageCredit": "사진: MonasteryInwang · CC BY-SA 4.0",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:Mount_Inwang.jpg"
     },
     {
       "region": "서울",
@@ -290,7 +371,10 @@
       "indoor": true,
       "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%8B%9D%EB%AC%BC%EC%9B%90",
       "lat": 37.5694,
-      "lng": 126.835
+      "lng": 126.835,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Seoul_botanic_park_03.jpg/960px-Seoul_botanic_park_03.jpg",
+      "imageCredit": "사진: korea.net · CC BY-SA 2.0",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:Seoul_botanic_park_03.jpg"
     }
   ]
 }
