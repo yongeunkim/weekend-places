@@ -1,7 +1,7 @@
 // 자동 생성 파일: data/places.json 을 고친 뒤 python3 make_places_js.py 를 실행하세요.
 window.PLACES_DATA = {
   "regions": [
-    "서울특별시",
+    "서울",
     "종로구",
     "중구",
     "용산구",
@@ -221,7 +221,7 @@ window.PLACES_DATA = {
       "lng": 126.9779
     },
     {
-      "region": "서울특별시",
+      "region": "서울",
       "name": "광화문광장",
       "desc": "세종대왕·이순신 동상이 선 서울의 중심 광장",
       "kind": "광장",
@@ -230,7 +230,7 @@ window.PLACES_DATA = {
       "lng": 126.97686
     },
     {
-      "region": "서울특별시",
+      "region": "서울",
       "name": "명동",
       "desc": "명동성당과 거리 구경이 가득한 대표 번화가",
       "kind": "거리",
@@ -239,7 +239,7 @@ window.PLACES_DATA = {
       "lng": 126.98716
     },
     {
-      "region": "서울특별시",
+      "region": "서울",
       "name": "낙산공원",
       "desc": "한양도성 성곽길 따라 야경이 예쁜 언덕 공원",
       "kind": "공원",
@@ -248,7 +248,7 @@ window.PLACES_DATA = {
       "lng": 127.00761
     },
     {
-      "region": "서울특별시",
+      "region": "서울",
       "name": "인왕산",
       "desc": "성곽길 따라 오르면 서울 도심이 한눈에",
       "kind": "산",
@@ -257,7 +257,7 @@ window.PLACES_DATA = {
       "lng": 126.9578
     },
     {
-      "region": "서울특별시",
+      "region": "서울",
       "name": "서울식물원",
       "desc": "세계 여러 기후의 식물을 만나는 대형 온실",
       "kind": "식물원",
