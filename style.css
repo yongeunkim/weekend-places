@@ -106,3 +106,4 @@ main { max-width: 960px; margin: 0 auto; padding: 0 20px 40px; }
 .card a { color: var(--green); font-size: 0.85rem; }
 
 .footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 24px 20px 40px; }
+.btn-gift:disabled { background: #d9a3ab; cursor: not-allowed; }

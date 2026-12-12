@@ -10,16 +10,15 @@
 
 ## 실행
 
-브라우저는 `file://` 로 연 페이지에서 JSON 을 읽지 못하므로, 폴더에서 간단한 정적 서버를 띄워 여세요.
-
-```bash
-python3 -m http.server 8000
-# http://localhost:8000 접속
-```
-
-GitHub Pages 에 올려도 그대로 동작합니다.
+`index.html` 을 더블클릭하면 브라우저에서 바로 열립니다 (서버 필요 없음).
 
 ## 장소 추가하기
 
 `data/places.json` 의 `places` 에 항목을 추가하면 됩니다. 새 지역이면 `regions` 에도 이름을 넣어 주세요.
 영업시간·가격처럼 자주 바뀌는 정보는 넣지 않습니다.
+
+`data/places.js` 는 파일을 더블클릭해 열 때 쓰는 복사본입니다. `places.json` 을 고친 뒤 아래 명령으로 다시 만들어 주세요.
+
+```bash
+python3 make_places_js.py
+```

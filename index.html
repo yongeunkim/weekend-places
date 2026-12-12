@@ -16,16 +16,12 @@
   <main>
     <section class="picker" aria-label="장소 고르기">
       <div class="picker-row">
-        <h2>지역</h2>
+        <h2>어느 지역으로 갈까요?</h2>
         <div id="regions" class="chips" role="group" aria-label="지역"></div>
       </div>
-      <div class="picker-row">
-        <h2>어떤 곳이 좋아요?</h2>
-        <div id="kinds" class="chips" role="group" aria-label="장소 종류"></div>
-      </div>
       <div class="actions">
-        <button id="pick" class="btn-gift" type="button">🎁 한 곳만 골라 주세요</button>
-        <button id="reset" class="btn-plain" type="button">전체 보기</button>
+        <button id="pick" class="btn-gift" type="button">🎁 이 지역에서 한 곳만 골라 주세요</button>
+        <button id="reset" class="btn-plain" type="button">다시 전체 보기</button>
       </div>
     </section>
 
@@ -35,6 +31,7 @@
 
   <footer class="footer">장소 정보는 위키백과를 참고했어요. 방문 전 운영 정보는 꼭 확인해 주세요.</footer>
 
+  <script src="data/places.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
