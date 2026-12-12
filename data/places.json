@@ -1,5 +1,6 @@
 {
   "regions": [
+    "서울특별시",
     "종로구",
     "중구",
     "용산구",
@@ -217,6 +218,51 @@
       "source": "https://ko.wikipedia.org/wiki/%EB%B6%81%ED%95%9C%EC%82%B0",
       "lat": 37.6588,
       "lng": 126.9779
+    },
+    {
+      "region": "서울특별시",
+      "name": "광화문광장",
+      "desc": "세종대왕·이순신 동상이 선 서울의 중심 광장",
+      "kind": "광장",
+      "source": "https://ko.wikipedia.org/wiki/%EA%B4%91%ED%99%94%EB%AC%B8%EA%B4%91%EC%9E%A5",
+      "lat": 37.57278,
+      "lng": 126.97686
+    },
+    {
+      "region": "서울특별시",
+      "name": "명동",
+      "desc": "명동성당과 거리 구경이 가득한 대표 번화가",
+      "kind": "거리",
+      "source": "https://ko.wikipedia.org/wiki/%EB%AA%85%EB%8F%99",
+      "lat": 37.56316,
+      "lng": 126.98716
+    },
+    {
+      "region": "서울특별시",
+      "name": "낙산공원",
+      "desc": "한양도성 성곽길 따라 야경이 예쁜 언덕 공원",
+      "kind": "공원",
+      "source": "https://ko.wikipedia.org/wiki/%EB%82%99%EC%82%B0%EA%B3%B5%EC%9B%90",
+      "lat": 37.58053,
+      "lng": 127.00761
+    },
+    {
+      "region": "서울특별시",
+      "name": "인왕산",
+      "desc": "성곽길 따라 오르면 서울 도심이 한눈에",
+      "kind": "산",
+      "source": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%99%95%EC%82%B0",
+      "lat": 37.585,
+      "lng": 126.9578
+    },
+    {
+      "region": "서울특별시",
+      "name": "서울식물원",
+      "desc": "세계 여러 기후의 식물을 만나는 대형 온실",
+      "kind": "식물원",
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%8B%9D%EB%AC%BC%EC%9B%90",
+      "lat": 37.5694,
+      "lng": 126.835
     }
   ]
 }
