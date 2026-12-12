@@ -22,6 +22,7 @@
     <div class="regionbar-inner">
       <span class="regionbar-label">어느 지역으로 갈까요?</span>
       <div id="regions" class="chips" role="group" aria-label="지역"></div>
+      <button id="indoor" class="toggle-indoor" type="button" aria-pressed="false" title="비 오는 날엔 실내 장소만 볼 수 있어요">☔ 실내만</button>
     </div>
   </nav>
 
@@ -36,6 +37,7 @@
         <h2 id="status" class="status" aria-live="polite"></h2>
         <button id="pick" class="btn-gift" type="button">🎁 한 곳만 골라 주세요</button>
       </div>
+      <p id="empty" class="empty" hidden></p>
       <div id="cards" class="cards" aria-label="갈 만한 곳"></div>
     </section>
   </main>
